@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Bhairabi Sahu - Project Phoenix",
+  "short_name": "Phoenix",
+  "description": "Megha's Personal Command Centre",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/phoenix.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
